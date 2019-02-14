@@ -1,0 +1,5 @@
+1. ~/packages/kafka_2.11-0.11.0.3$ bin/zookeeper-server-start.sh config/zookeeper.properties
+
+2. ~/packages/kafka_2.11-0.11.0.3$ bin/kafka-server-start.sh config/server.properties
+
+3. ~/packages/kafka_2.11-0.11.0.3$ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic my-topic
