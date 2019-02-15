@@ -15,7 +15,7 @@
 6. Under-replicated partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
 --describe --under-replicated-partitions
 
-7.Overriding Topic Configuration Defaults #kafka-configs.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+7. Overriding Topic Configuration Defaults #kafka-configs.sh --zookeeper zoo1.example.com:2181/kafka-cluster
 --alter --entity-type topics --entity-name <topic name>
 --add-config <key>=<value>[,<key>=<value>...]
 
