@@ -1,0 +1,24 @@
+1. Topic Creation # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster --create
+--topic my-topic --replication-factor 2 --partitions 8
+
+2. Increasing Partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+--alter --topic my-topic --partitions 16
+
+3. Deleting Partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+--delete --topic my-topic
+
+4. Listing all topics # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+--list
+
+5. Describe Topic Details # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster --describe
+
+6. Under-replicated partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+--describe --under-replicated-partitions
+
+7.Overriding Topic Configuration Defaults #kafka-configs.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+--alter --entity-type topics --entity-name <topic name>
+--add-config <key>=<value>[,<key>=<value>...]
+
+* cleanup.policy If set to compact , the messages in this topic will be discarded such that only the most recent message with a given key is retained (log compacted).
+* compression.type The compression type used by the broker when writing message batches for this topic to disk. Current values are gzip , snappy , and lz4 .
+* delete.retention.ms How long, in milliseconds, deleted tombstones will be retained for this topic. Only valid
