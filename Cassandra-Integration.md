@@ -1,0 +1,1 @@
+CREATE TABLE emp1.HR_DATA (id UUID, satisfaction_level float, last_evaluation float, number_project int, average_montly_hours int, time_spend_company int, Work_accident int, left int, promotion_last_5years int, sales text, salary text, PRIMARY KEY(id)) ;
