@@ -2,3 +2,9 @@
 
 2. COPY emp1.emp_data FROM '/home/awantik/JPM/HR_comma_sep.csv' WITH DELIMITER = ',' AND HEADER = TRUE;
 
+CREATE TABLE jpm.house_rental_data2 (id int, Sqft text, Floor text, TotalFloor text, Bedroom text, LivingRoom text, Bathroom text, Price text, PRIMARY KEY(id));
+
+COPY jpm.house_rental_data FROM '/home/awantik/Downloads/house_rental_data.csv.txt' WITH DELIMITER = ',' AND HEADER = TRUE;
+
+
+
