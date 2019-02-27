@@ -1,3 +1,12 @@
+
+### Java Installation
+
+* sudo add-apt-repository ppa:webupd8team/java
+* sudo apt update;
+* sudo apt install oracle-java8-installer
+
+* tar -xvf <>
+
 1. ~/packages/kafka_2.11-0.11.0.3$ bin/zookeeper-server-start.sh config/zookeeper.properties
 
 2. ~/packages/kafka_2.11-0.11.0.3$ bin/kafka-server-start.sh config/server.properties
