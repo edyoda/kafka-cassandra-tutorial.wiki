@@ -19,8 +19,12 @@
 --alter --entity-type topics --entity-name <topic name>
 --add-config <key>=<value>[,<key>=<value>...]
 
+8. Listing all brokers
+
+
 * cleanup.policy If set to compact , the messages in this topic will be discarded such that only the most recent message with a given key is retained (log compacted).
 * compression.type The compression type used by the broker when writing message batches for this topic to disk. Current values are gzip , snappy , and lz4 .
 * delete.retention.ms How long, in milliseconds, deleted tombstones will be retained for this topic. 
 
 8. Understanding server.properties
+ ./bin/zookeeper-shell.sh localhost:2181 <<< "ls /brokers/ids"
