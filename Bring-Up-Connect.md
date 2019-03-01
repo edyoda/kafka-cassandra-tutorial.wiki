@@ -3,3 +3,4 @@
 3. Start worker - bin/connect-distributed.sh config/connect-distributed.properties
 4. curl http://localhost:8083/
 5. curl http://localhost:8083/connector-plugins
+6. echo '{"name":"load-kafka-config", "config":{"connector.class":"FileStreamSource","file":"config/server.properties","topic":"newdemo"}}' | curl -X POST -d @- http://localhost:8083/connectors --header "content-Type:application/json"
