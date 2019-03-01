@@ -4,3 +4,4 @@
 4. curl http://localhost:8083/
 5. curl http://localhost:8083/connector-plugins
 6. echo '{"name":"load-kafka-config", "config":{"connector.class":"FileStreamSource","file":"config/server.properties","topic":"newdemo"}}' | curl -X POST -d @- http://localhost:8083/connectors --header "content-Type:application/json"
+7. bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic newdemo --from-beginning
