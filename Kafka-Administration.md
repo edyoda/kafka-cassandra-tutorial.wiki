@@ -1,18 +1,18 @@
-1. Topic Creation # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster --create
+1. Topic Creation # kafka-topics.sh --zookeeper localhost:2181 --create
 --topic my-topic --replication-factor 2 --partitions 8
 
-2. Increasing Partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+2. Increasing Partitions # kafka-topics.sh --zookeeper localhost:2181
 --alter --topic my-topic --partitions 16
 
-3. Deleting Partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+3. Deleting Partitions # kafka-topics.sh --zookeeper localhost:2181
 --delete --topic my-topic
 
-4. Listing all topics # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+4. Listing all topics # kafka-topics.sh --zookeeper localhost:2181
 --list
 
-5. Describe Topic Details # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster --describe
+5. Describe Topic Details # kafka-topics.sh --zookeeper localhost:2181 --describe
 
-6. Under-replicated partitions # kafka-topics.sh --zookeeper zoo1.example.com:2181/kafka-cluster
+6. Under-replicated partitions # kafka-topics.sh --zookeeper localhost:2181
 --describe --under-replicated-partitions
 
 7. Overriding Topic Configuration Defaults #kafka-configs.sh --zookeeper zoo1.example.com:2181/kafka-cluster
