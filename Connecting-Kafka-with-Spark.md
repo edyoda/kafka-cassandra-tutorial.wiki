@@ -1,1 +1,1 @@
-1. spark-submit --master local --jars spark-cassandra-connector-2.4.0-s_2.11.jar,spark-sql-kafka-0-10_2.11-2.4.0.jar,spark-streaming_2.11-2.4.0.jar,kafka-clients-0.11.0.3.jar,jsr166e-1.1.0.jar --py-files additionalCode/dist/PySparkUtilities-0.1.dev0-py3.7.egg kafka-spark.py 
+1.  spark-submit --master local --jars spark-sql-kafka-0-10_2.11-2.4.0.jar,spark-streaming_2.11-2.4.0.jar,kafka-clients-0.11.0.3.jar spark_kafka_json.py 
