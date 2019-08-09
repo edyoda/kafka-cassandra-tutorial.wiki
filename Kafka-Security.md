@@ -19,10 +19,10 @@
 - setup a certificate authority 
 - setup a broker certificate 
 - Sign a broker certificate 
-- Key store for kafka broker
-- Trust store for kafka client
-- Reboot Kafka broker with SSL mode
-- Test setup using SSL producer & SSL consumer
+- Key##  store for kafka broker
+## - Trust store for kafka client
+## - Reboot Kafka broker with SSL mode
+## - Test setup using SSL producer & SSL consumer
 
 ### Create a CA
 - Most of the organization already have CA
@@ -32,3 +32,10 @@
   - openssl req -new -newkey rsa:4096 -days 365 -x509 -subj "/CN=Kafka-Security-CA" -keyout ca-key -out ca-cert -nodes
   - results a private key & certificate
   
+### Setting up SSL in Kafka
+- Configure keystore & truststore for kafka brokers
+- Command to create keystore 
+  - keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass password -validity 360 -keysize 2048
+- Command to see keystore
+  - keytool -list -v -keystore keystore.jks
+
