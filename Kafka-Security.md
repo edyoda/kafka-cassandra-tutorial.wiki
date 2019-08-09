@@ -9,4 +9,5 @@
   - 1-way verification (Encrption) eg. browser-webserver
   - 2-way verification (Authentication) eg. SSL authentication
 - Kafka supports both types of SSL. 
+
 ![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/ssl-kafka.png?raw=true)
