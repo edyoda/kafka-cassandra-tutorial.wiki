@@ -1,4 +1,6 @@
 0. http://repo1.maven.org/maven2/org/apache/avro/avro-tools/1.8.2/
+   - avro-tools-1.8.2.jar 
+
 1. Install kafka confluent
    - zookeeper
    - kafka
