@@ -21,3 +21,12 @@
 
 #### Consume message
 6. bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic my-topic --from-beginning
+
+
+# Install Confluent Kafka
+* wget -qO - https://packages.confluent.io/deb/5.3/archive.key | sudo apt-key add -
+* sudo add-apt-repository "deb [arch=amd64] https://packages.confluent.io/deb/5.3 stable main"
+* sudo apt-get update && sudo apt-get install confluent-community-2.12
+* sudo systemctl start confluent-zookeeper
+* sudo systemctl start confluent-kafka
+* sudo systemctl start confluent-schema-registry
