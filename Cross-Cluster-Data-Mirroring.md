@@ -30,3 +30,5 @@
 
 ![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/mm-kafka.png?raw=true)
 
+* Command
+  - bin/kafka-mirror-maker --consumer.config etc/kafka/consumer.properties --producer.config etc/kafka/producer.properties --new.consumer --num.streams=2 --whitelist ".*"
