@@ -12,6 +12,7 @@
    - zookeeper
    - kafka
    - schema registry : localhost:8081
+   - http://localhost:8081/subjects/AvroClicks-value/versions/2
 
 2. Commands to create Avro
    - java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .
