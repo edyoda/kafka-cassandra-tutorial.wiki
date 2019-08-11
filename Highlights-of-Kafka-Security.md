@@ -9,8 +9,8 @@
 * Authorization using ACLs.
 
 ### Encryption (SSL)
-
-    ![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/enc-kafka.png?raw=true)
+* .
+![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/enc-kafka.png?raw=true)
 
 ### Authentication (SSL & SASL)
 
