@@ -10,10 +10,11 @@
 
 ### Encryption (SSL)
 
+    ![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/enc-kafka.png?raw=true)
 
 ### Authentication (SSL & SASL)
 
-    ![](https://miro.medium.com/max/700/1*VJV04WPxH8cvmPQtUF664w.png)
+    ![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/auth-auth.png?raw=true)
 
     - SSL Authentication
       * SSL Auth is basically leveraging a capability from SSL called two ways authentication. 
