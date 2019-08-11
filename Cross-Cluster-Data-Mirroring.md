@@ -32,3 +32,7 @@
 
 * Command
   - bin/kafka-mirror-maker --consumer.config etc/kafka/consumer.properties --producer.config etc/kafka/producer.properties --new.consumer --num.streams=2 --whitelist ".*"
+
+### Production
+* Most companies that use MirrorMaker have their own startup scripts that also include the configuration parameters they use. 
+* Production deployment systems like Ansible, Puppet, Chef, and Salt are often used to automate deployment and manage the many configuration options and files.
