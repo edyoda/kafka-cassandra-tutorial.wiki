@@ -8,4 +8,25 @@
 
 ### Use Cases of Cross-Cluster Mirroring
 * Regional and central clusters
-* 
+* Redundancy (DR)
+* Cloud migrations
+
+## Multicluster Architectures
+
+### Challenges
+* High latencies
+* Limited bandwidth
+* Higher costs
+
+### Hub & Spokes Architecture
+
+![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/cross-kf.png?raw=true)
+
+* Active-Active Architecture
+* Active-Standby Architecture
+
+### Kafka MirrorMaker
+* Apache Kafka contains a simple tool for mirroring data between two datacenters. It is called MirrorMaker and at its core, it is a collection of consumers, which are all part of the same consumer group and read data from the set of topics you chose to replicate.
+
+![](https://github.com/zekelabs/kafka-cassandra-tutorial/blob/master/mm-kafka.png?raw=true)
+
