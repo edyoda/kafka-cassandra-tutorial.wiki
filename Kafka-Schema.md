@@ -7,4 +7,4 @@
    - schema registry : localhost:8081
 
 2. Commands to create Avro
-   - java -jar avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .
+   - java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .
