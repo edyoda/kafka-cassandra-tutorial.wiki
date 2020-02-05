@@ -7,3 +7,4 @@
 7. bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic newdemo --from-beginning
 8. echo '{"name":"dump-kafka-config", "config":{"connector.class":"FileStreamSink","file":"mydata.txt","topics":"newdemo"}}' | curl -X POST -d @- http://localhost:8083/connectors --header "content-Type:application/json"
 9. curl -X DELETE http://localhost:8083/connectors/load-kafka-config
+10. curl -X DELETE http://localhost:8083/connectors/dump-kafka-config
