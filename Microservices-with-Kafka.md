@@ -1,3 +1,5 @@
+0. Zookeeper & Kafka Broker is running
+
 1. Run Eureka Server
 - Code Path - https://github.com/zekelabs/kafka-cassandra-tutorial/tree/master/micro-discovery-server
 - Check here after running: http://localhost:8761/
