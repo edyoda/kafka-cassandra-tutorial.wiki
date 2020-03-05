@@ -30,3 +30,6 @@
 * sudo systemctl start confluent-zookeeper
 * sudo systemctl start confluent-kafka
 * sudo systemctl start confluent-schema-registry
+
+## For windows
+https://docs.confluent.io/4.0.0/cloud-quickstart.html#windows
