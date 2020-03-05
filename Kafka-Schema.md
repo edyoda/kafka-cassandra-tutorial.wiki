@@ -1,4 +1,4 @@
-0. http://repo1.maven.org/maven2/org/apache/avro/avro-tools/1.8.2/
+0. https://repo1.maven.org/maven2/org/apache/avro/avro-tools/1.8.2/
    - avro-tools-1.8.2.jar 
 
    - Install sbt
