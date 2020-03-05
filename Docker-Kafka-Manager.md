@@ -7,4 +7,4 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 
 sudo docker run -it --rm --net="host" -p 9000:9000 -e ZK_HOSTS="localhost:2181" sheepkiller/kafka-manager
 
-Credits @gpta.abhay@gmail.com
+https://hub.docker.com/r/sheepkiller/kafka-manager
