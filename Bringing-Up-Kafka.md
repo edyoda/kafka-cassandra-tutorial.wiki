@@ -32,4 +32,4 @@
 * sudo systemctl start confluent-schema-registry
 
 ## For windows
-https://docs.confluent.io/4.0.0/cloud-quickstart.html#windows
+https://docs.confluent.io/4.0.0/installation/docker/docs/quickstart.html
