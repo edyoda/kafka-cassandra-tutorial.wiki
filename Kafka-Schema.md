@@ -16,3 +16,12 @@
 
 2. Commands to create Avro
    - java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .
+
+3. Complete Flow
+   - Download Kafka-Schema.zip
+   - Put avro-tools in base dir of Kafka-Schema
+   - For ConsumerV1, execute 'java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .'
+   - This creates the ser-der file ClickrecordV1.java
+   - sbt run, this registers the schema with the schema server
+   - And, subscribes to the topic
+   - Similary, run producerv1/v2 & consumerv2
