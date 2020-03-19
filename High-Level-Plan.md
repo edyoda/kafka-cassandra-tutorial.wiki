@@ -7,7 +7,8 @@
 * Kafka Managers & administration
 * Java applications for producer & consumer
 * Microservices & Kafka Integration
-#Day 3
+
+# Day 3
 * Schema Servers with Confluent Kafka
 * Kafka streams & Connect
 * Mirrormaker & Security
