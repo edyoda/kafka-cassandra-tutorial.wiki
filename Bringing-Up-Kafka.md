@@ -33,3 +33,6 @@
 
 ## For windows
 https://docs.confluent.io/4.0.0/installation/docker/docs/quickstart.html
+
+## Install Kafka on Windows
+https://dzone.com/articles/running-apache-kafka-on-windows-os
