@@ -11,3 +11,5 @@ Link of Application - https://github.com/edyoda/kafka-cassandra-tutorial/blob/ma
 7. Create topic is Kafka
 8. Run producer, only
 9. Run consumer, only 
+
+Changing Java version - https://stackoverflow.com/questions/8122843/how-to-have-eclipse-use-jdk8-to-compile-a-project
