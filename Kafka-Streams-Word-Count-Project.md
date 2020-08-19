@@ -6,3 +6,5 @@
 6. Write messages in producer
 7. See word count in consumer
 8. To deserilize messgae - bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic word-count-output --from-beginning --property value.deserializer=org.apache.kafka.common.serialization.LongDeserializer --property print.key=true
+
+* More API doucmentation - https://kafka.apache.org/26/documentation/streams/developer-guide/
