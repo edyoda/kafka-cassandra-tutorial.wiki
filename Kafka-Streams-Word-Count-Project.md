@@ -5,4 +5,4 @@
 5. Run Kafka Stream Application
 6. Write messages in producer
 7. See word count in consumer
-8. To deserilize messgae - bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic streams-wordcount-output --from-beginning --property value.deserializer=org.apache.kafka.common.serialization.LongDeserializer --property print.key=true
+8. To deserilize messgae - bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic word-count-output --from-beginning --property value.deserializer=org.apache.kafka.common.serialization.LongDeserializer --property print.key=true
