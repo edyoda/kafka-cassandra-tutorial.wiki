@@ -32,7 +32,7 @@
 * sudo systemctl start confluent-schema-registry
 * The above 3 commands will not have any output, they are demons
 
-# To see the status
+## To see the status
 * sudo systemctl status confluent-zookeeper
 * sudo systemctl status confluent-kafka
 * sudo systemctl status confluent-schema-registry
