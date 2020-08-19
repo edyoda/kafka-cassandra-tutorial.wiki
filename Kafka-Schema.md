@@ -26,3 +26,5 @@
    - sbt run, this registers the schema with the schema server
    - And, subscribes to the topic
    - Similary, run producerv1/v2 & consumerv2
+
+<img src="https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Kafka%20Schema.jpg">
