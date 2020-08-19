@@ -22,7 +22,7 @@
    - java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .
 
 3. Complete Flow
-   - Download Kafka-Schema.zip
+   - Download Kafka-Schema.zip - https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Kafka-Schema.zip
    - Put avro-tools in base dir of Kafka-Schema
    - For ConsumerV1, execute 'java -jar ../avro-tools-1.8.2.jar compile schema ClickRecordV1.avsc .'
    - This creates the ser-der file Clickrecord.java
