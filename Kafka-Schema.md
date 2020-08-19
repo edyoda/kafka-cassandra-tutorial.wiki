@@ -7,6 +7,9 @@
       - sudo apt-get update
       - sudo apt-get install sbt
 
+   - Install sbt for Windows
+      - https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Windows.html 
+
 
 1. Install kafka confluent
    - zookeeper
