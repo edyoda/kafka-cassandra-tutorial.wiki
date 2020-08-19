@@ -9,6 +9,7 @@
 
    - Install sbt for Windows
       - https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Windows.html 
+      - click on msi installer 
 
 
 1. Install kafka confluent
