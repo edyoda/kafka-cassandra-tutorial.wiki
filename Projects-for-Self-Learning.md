@@ -6,6 +6,8 @@
    <img src="https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Project%201-Image.jpg?raw=true">
 
 2. Do the above activity using microservices.
+   
+   <img src="https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Project-2-Image.jpg">
 
 3. 
 
