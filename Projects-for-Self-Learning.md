@@ -22,3 +22,14 @@
 5. Research Activity: Look for additional tools for monitoring/managing Kafka. Submit their analysis.
 
 
+## 5th Day Task: Try to do any 3
+
+1. Research Activity: Choose a domain of your interest. And, get one detailed case study of deployment.
+   The detailed Case Study consist of the following 
+   * Objective of the Organization/Product
+   * Why they needed Kafka
+   * How was it deployed
+   * What are other connecting technologies
+
+2. 
+
