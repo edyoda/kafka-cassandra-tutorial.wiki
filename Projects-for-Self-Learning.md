@@ -22,7 +22,7 @@
 5. Research Activity: Look for additional tools for monitoring/managing Kafka. Submit their analysis.
 
 
-## 5th Day Task: Try to do any 3
+## 5th Day Task: Try to do any 2. 3 is Great
 
 1. Research Activity: Choose a domain of your interest. And, get one detailed case study of deployment. (2-3 hours)
    The detailed Case Study consist of the following 
@@ -41,3 +41,7 @@
     
     <img src="https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Project-12.png">
 
+3. Research Activity: Exploring confluent hub for finding connectors of your interest & try using any free version of those.
+   Path https://www.confluent.io/hub/
+
+4. Research Activity:  Explore https://aws.amazon.com/msk/ to understand various case study & deployment
