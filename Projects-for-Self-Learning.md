@@ -2,6 +2,7 @@
 
 * Setup Required - Kafka Broker Running. Don't need anything else
 * Data - https://raw.githubusercontent.com/edyoda/data-science-complete-tutorial/master/Data/titanic-train.csv.txt
+* Submission Link - https://forms.gle/p8TxPLuZMoUgPjfp9
 
 1. Producer & Consumer for Custom Class of Data. Read data from your choice of CSV file at producer's end. 
    Hint: Work on Kafka-Producer-Consumer Code
