@@ -24,12 +24,20 @@
 
 ## 5th Day Task: Try to do any 3
 
-1. Research Activity: Choose a domain of your interest. And, get one detailed case study of deployment.
+1. Research Activity: Choose a domain of your interest. And, get one detailed case study of deployment. (2-3 hours)
    The detailed Case Study consist of the following 
    * Objective of the Organization/Product
    * Why they needed Kafka
    * How was it deployed
    * What are other connecting technologies
+   * Bonus: If you can figure out how your team/close teams are using it.
+   * Go for complex topology
 
-2. 
+2. You have a schema server running. Follow the following steps
+   * Producer sending v1 of titanic data & consumerv1 receiving the data using schema server.
+   * Now, you will be adding one Kafka stream application which will read the Pclass & add a new col - wealth_status. If Pclass == 1/2, mark passenger Rich else Poor.
+   * Because of this the schema no longer remains the same. To support the new schema, we need to have consumerV2.
+   * Now, both the consumer should be able to process the same data in their way. This means V1 will receive fields of its interest & so does V2.
+    
+    <img src="https://github.com/edyoda/kafka-cassandra-tutorial/blob/master/Project-12.png">
 
